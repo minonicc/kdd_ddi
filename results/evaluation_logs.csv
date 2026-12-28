@@ -1,0 +1,13 @@
+dataset,split,config,seed,log,acc,macro_f1,kappa
+DrugBank2025,S0,brics_s0_sk_pair_top64_global_entity_molecule_root,42,eval_20261205_150804.log,0.936294,0.879455,0.930237
+DrugBank2025,S0,brics_s0_sk_pair_top64_global_entity_molecule_root,42,eval_20261206_194317.log,0.947034,0.900643,0.941980
+DrugBank2025,S1,brics_s1_sk_pair_top64_global,42,eval_20261204_100808.log,0.615180,0.485213,0.576622
+DrugBank2025,S1,brics_s1_sk_pair_top64_global,42,eval_20261205_134537.log,0.622703,0.528674,0.585785
+DrugBank2025,S2,brics_s2_sk_pair_top64_global,42,eval_20261210_083740.log,0.367885,0.213553,0.307192
+DrugBank2025,S2,brics_s2_sk_pair_top64_global,42,eval_20261211_085601.log,0.361264,0.208044,0.302430
+DrugBank2016,S0,s0_sk_pair_top64_global_entity_molecule_root,42,eval_20261215_235905.log,0.954840,0.917391,0.946356
+DrugBank2016,S0,s0_sk_pair_top64_global_entity_molecule_root,42,eval_20261216_093515.log,0.961243,0.904731,0.954020
+DrugBank2016,S1,s1_sk_pair_top64_global,42,eval_20261216_163554.log,0.679197,0.610083,0.609464
+DrugBank2016,S1,s1_sk_pair_top64_global,42,eval_20261217_051211.log,0.684580,0.632465,0.612958
+DrugBank2016,S2,s2_sk_pair_top64_global,42,eval_20261218_043255.log,0.458180,0.321363,0.327048
+DrugBank2016,S2,s2_sk_pair_top64_global,42,eval_20261218_192518.log,0.439769,0.347548,0.309968

@@ -1,0 +1,11 @@
+/data/
+/work_dirs/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.pt
+*.pth
+*.pkl
+*.sqlite
+*.log
+.env
